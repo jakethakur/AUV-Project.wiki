@@ -1,0 +1,1 @@
+TBD. In the meanwhile, use this website: http://www.instructables.com/id/How-to-Communicate-Neo-6M-GPS-to-Arduino/.
