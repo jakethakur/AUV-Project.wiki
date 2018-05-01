@@ -6,7 +6,7 @@ You'll need to install the default Arduino IDE first from [this link](https://ww
 ### Plug in Arduino
 Use the USB port to plug in the Arduino. Your computer will likely need to download some driver software before it will work.
 
-### Install driver software
+### Install Driver Software
 After the downloads and installations of the above two steps have finished, go to [this link](http://www.wch.cn/download/CH341SER_EXE.html) and click the blue download button. After installing, a program should pop up that has an install button (as well as uninstall and help, but you can ignore them). Press the install button, and wait until a popup that says the driver installation has completed.
 
 ### Select the Arduino in the IDE
