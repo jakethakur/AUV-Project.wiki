@@ -15,6 +15,8 @@ You might need to restart the Arduino IDE installed in step 1 to see the Arduino
 Click on "tools" again, then hover over "port". "COMx" should appear, where "x" is a number (e,g "COM3"). Select it. If nothing appears, then the above steps haven't worked; post a comment [here](https://github.com/jakethakur22/AUV-Project/issues/1)!
 
 ### Test the Arduino
-To test it, click on the "file" tab, and then hover over "examples" and "01.basics". Click on "blink". A new window should open; click the arrow button at the top on this new window. After compiling, the Arduino should blink its LED next to the "L". It worked! If this doesn't work, please post a comment [here](https://github.com/jakethakur22/AUV-Project/issues/1) to let me know.
+To test it, click on the "file" tab, and then hover over "examples" and "01.basics". Click on "blink". A new window should open; click the arrow button at the top on this new window to send the code to the Arduino. After compiling, the Arduino should blink its LED next to the "L". It worked!
+
+If this doesn't work, please post a comment [here](https://github.com/jakethakur22/AUV-Project/issues/1) to let me know.
 
 _Primary source: http://www.instructables.com/id/How-to-fix-bad-Chinese-Arduino-clones/_
